@@ -1,0 +1,11 @@
+cat << 'EOF' > samples/sample_auth.log
+2026-11-26T09:14:02+11:00 devbox sshd[1021]: Accepted publickey for alex from 192.168.1.50 port 51220 ssh2: ED25519 SHA256:examplekey
+2026-11-26T09:15:10+11:00 devbox sudo[1088]:     alex : TTY=pts/0 ; PWD=/home/alex ; USER=root ; COMMAND=/usr/bin/apt update
+2026-11-26T14:01:05+11:00 devbox sshd[1402]: Failed password for invalid user admin from 203.0.113.45 port 44102 ssh2
+2026-11-26T14:01:18+11:00 devbox sshd[1405]: Failed password for invalid user admin from 203.0.113.45 port 44108 ssh2
+2026-11-26T14:01:29+11:00 devbox sshd[1409]: Failed password for root from 203.0.113.45 port 44115 ssh2
+2026-11-26T14:01:41+11:00 devbox sshd[1413]: Failed password for root from 203.0.113.45 port 44120 ssh2
+2026-11-26T14:01:52+11:00 devbox sshd[1417]: Failed password for root from 203.0.113.45 port 44129 ssh2
+2026-11-26T03:22:11+11:00 devbox sshd[1890]: Accepted password for deploy from 198.51.100.22 port 59801 ssh2
+2026-11-26T03:23:04+11:00 devbox sudo[1912]:   deploy : pam_unix(sudo:auth): authentication failure; logname=deploy uid=1001 euid=0 tty=/dev/pts/1 ruser=deploy rhost=  user=deploy
+EOF
