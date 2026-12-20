@@ -62,3 +62,7 @@ def main(argv: Optional[list[str]] = None) -> int:
         print(format_alerts_text(alerts))
 
     return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
